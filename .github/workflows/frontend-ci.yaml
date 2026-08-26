@@ -1,11 +1,11 @@
 name: Frontend Continuous Integration
 
 # Trigger on:
-#  - pull_request events targeting main, but only when frontend files changed
+#  - pull_request events targeting master, but only when frontend files changed
 #  - manual runs via the "Run workflow" button in the GitHub UI
 on:
   pull_request:
-    branches: [main]
+    branches: [master]
     paths:
       - 'starter/frontend/**'
   workflow_dispatch: {}

@@ -1,11 +1,11 @@
 name: Backend Continuous Deployment
 
 # Trigger on:
-#  - push events to main, but only when backend files changed
+#  - push events to master, but only when backend files changed
 #  - manual runs via the "Run workflow" button in the GitHub UI
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - 'starter/backend/**'
   workflow_dispatch: {}

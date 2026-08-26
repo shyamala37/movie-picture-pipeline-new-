@@ -1,11 +1,11 @@
 name: Backend Continuous Integration
 
 # Trigger on:
-#  - pull_request events targeting main, but only when backend files changed
+#  - pull_request events targeting master, but only when backend files changed
 #  - manual runs via the "Run workflow" button in the GitHub UI
 on:
   pull_request:
-    branches: [main]
+    branches: [master]
     paths:
       - 'starter/backend/**'
   workflow_dispatch: {}
