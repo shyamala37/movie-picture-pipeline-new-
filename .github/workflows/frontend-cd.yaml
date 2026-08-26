@@ -12,7 +12,7 @@ on:
 
 env:
   AWS_REGION: us-east-1
-  ECR_REPOSITORY: mp-frontend   # must match the ECR repo name you created
+  ECR_REPOSITORY: frontend   # must match the ECR repo name you created
 
 defaults:
   run:
